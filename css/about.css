@@ -1,0 +1,376 @@
+/* ABOUT HERO */
+
+.about-hero {
+    height: 350px;
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+                url("../images/hotel-banner.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.about-hero h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.about-hero p {
+    font-size: 18px;
+    color: silver;
+}
+
+
+/* ABOUT SECTION */
+
+.about-section {
+    padding: 80px 8%;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #171717;
+}
+
+.about-text p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+
+/* MISSION AND VISION */
+
+.mission-section {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 60px 8%;
+    background: #f1f1f1;
+}
+
+.mission-card {
+    flex: 1;
+    background: white;
+    padding: 35px;
+    text-align: center;
+    border-radius: 10px;
+    border-bottom: 4px solid silver;
+    transition: 0.4s ease;
+}
+
+.mission-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.mission-card h2 {
+    margin-bottom: 15px;
+    color: #171717;
+}
+
+.mission-card p {
+    color: #555;
+    line-height: 1.7;
+}
+
+
+/* WHY CHOOSE US */
+
+.why-choose {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.why-choose h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #171717;
+}
+
+.choose-container {
+    display: flex;
+    gap: 25px;
+}
+
+.choose-card {
+    flex: 1;
+    padding: 35px 25px;
+    background: #171717;
+    color: white;
+    border-radius: 10px;
+    transition: 0.4s ease;
+}
+
+.choose-card:hover {
+    transform: translateY(-10px);
+    background: #333;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.choose-card h3 {
+    color: silver;
+    margin-bottom: 15px;
+}
+
+.choose-card p {
+    line-height: 1.7;
+}
+
+
+/* ABOUT PAGE RESPONSIVENESS */
+
+@media (max-width: 900px) {
+
+    .about-container {
+        gap: 30px;
+    }
+
+    .about-image img {
+        height: 300px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .about-hero {
+        height: 280px;
+    }
+
+    .about-hero h1 {
+        font-size: 28px;
+    }
+
+    .about-hero p {
+        font-size: 15px;
+    }
+
+    .about-container {
+        flex-direction: column;
+    }
+
+    .about-image img {
+        height: 250px;
+    }
+
+    .about-text h2 {
+        font-size: 26px;
+    }
+
+    .mission-section {
+        flex-direction: column;
+    }
+
+    .choose-container {
+        flex-direction: column;
+    }
+
+    .why-choose h2 {
+        font-size: 25px;
+    }
+
+}
+
+/* ==============================
+   HOTEL HIGHLIGHTS SECTION
+============================== */
+
+.highlights-section {
+    padding: 80px 8%;
+    background: #171717;
+    text-align: center;
+}
+
+.highlights-section h2 {
+    font-size: 32px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.highlights-intro {
+    color: #C0C0C0;
+    margin-bottom: 45px;
+    line-height: 1.7;
+}
+
+.highlights-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.highlight-card {
+    padding: 35px 20px;
+    background: #252525;
+    border: 1px solid #555;
+    border-radius: 10px;
+    transition: 0.4s ease;
+}
+
+.highlight-card:hover {
+    transform: translateY(-10px);
+    border-color: silver;
+    background: #333;
+}
+
+.highlight-card h3 {
+    color: #C0C0C0;
+    margin-bottom: 15px;
+}
+
+.highlight-card p {
+    color: #ddd;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+
+/*CORE VALUES SECTION*/
+
+.values-section {
+    padding: 80px 8%;
+    background: #F8F8F8;
+}
+
+.values-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.values-content h2 {
+    font-size: 32px;
+    color: #171717;
+    margin-bottom: 20px;
+}
+
+.values-content p {
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.values-content ul {
+    list-style: none;
+}
+
+.values-content ul li {
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    background: white;
+    border-left: 4px solid silver;
+    color: #333;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.values-content ul li:hover {
+    padding-left: 25px;
+    background: #eee;
+}
+
+
+   /* BOOKING CALL TO ACTION */
+
+.about-booking {
+    padding: 80px 8%;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.85),
+        rgba(0, 0, 0, 0.85)
+    ), url("../images/hotel-banner.jpg");
+
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: white;
+}
+
+.about-booking h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about-booking p {
+    color: #ccc;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.about-book-btn {
+    display: inline-block;
+    padding: 14px 30px;
+    background: silver;
+    color: #171717;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.4s ease;
+}
+
+.about-book-btn:hover {
+    background: white;
+    transform: translateY(-5px);
+}
+
+
+@media (max-width: 900px) {
+
+    .highlights-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .highlights-section,
+    .values-section,
+    .about-booking {
+        padding: 55px 6%;
+    }
+
+    .highlights-section h2,
+    .values-content h2,
+    .about-booking h2 {
+        font-size: 25px;
+    }
+
+    .highlights-container {
+        grid-template-columns: 1fr;
+    }
+
+    .highlight-card {
+        padding: 30px 20px;
+    }
+
+}
