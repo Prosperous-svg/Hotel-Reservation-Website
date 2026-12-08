@@ -1,0 +1,344 @@
+.details-intro,
+.room-services {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.details-intro h2,
+.room-services h2 {
+    font-size: 32px;
+    color: #C0C0C0;
+    margin-bottom: 20px;
+}
+
+.details-intro p,
+.room-services > p {
+    max-width: 750px;
+    margin: auto;
+    color: #777777;
+    line-height: 1.8;
+}
+
+
+/* PAGE HERO */
+
+.details-hero {
+    min-height: 400px;
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+                url("../images/hotel-banner.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #FFFFFF;
+    padding: 40px 20px;
+}
+
+.details-hero-content {
+    animation: fadeUp 1s ease;
+}
+
+.details-hero h1 {
+    font-size: 48px;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.details-hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #C0C0C0;
+}
+
+
+/* BUTTONS */
+
+.details-btn {
+    display: inline-block;
+    padding: 13px 28px;
+    background: #C0C0C0;
+    color: #171717;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: 0.3s ease;
+}
+
+.details-btn:hover {
+    background: #FFFFFF;
+    transform: translateY(-4px);
+}
+
+
+/* ROOM DETAILS SECTIONS */
+
+.room-detail-section {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 70px 8%;
+    background: #171717;
+}
+
+.room-detail-section.reverse {
+    flex-direction: row-reverse;
+    background: #222222;
+}
+
+.room-detail-image,
+.room-detail-content {
+    flex: 1;
+}
+
+.room-detail-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: 0.4s ease;
+}
+
+.room-detail-image img:hover {
+    transform: scale(1.03);
+}
+
+.room-detail-content {
+    color: #FFFFFF;
+}
+
+.room-label {
+    display: inline-block;
+    color: #C0C0C0;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.room-detail-content h2 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.room-detail-content h3 {
+    color: #C0C0C0;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.room-detail-content h3 small {
+    font-size: 14px;
+    color: #777777;
+}
+
+.room-detail-content p {
+    color: #CCCCCC;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.room-detail-content h4 {
+    font-size: 19px;
+    margin-bottom: 12px;
+    color: #C0C0C0;
+}
+
+.room-detail-content ul {
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+.room-detail-content ul li {
+    color: #CCCCCC;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.room-detail-content .room-capacity {
+    margin-bottom: 25px;
+}
+
+
+/* ADDITIONAL HOTEL SERVICES */
+
+.room-services {
+    background: #111111;
+    color: #FFFFFF;
+}
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.service-box {
+    background: #222222;
+    padding: 30px 20px;
+    border: 1px solid #444444;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.service-box:hover {
+    transform: translateY(-8px);
+    border-color: #C0C0C0;
+}
+
+.service-box h3 {
+    color: #C0C0C0;
+    margin-bottom: 15px;
+}
+
+.service-box p {
+    color: #AAAAAA;
+    line-height: 1.7;
+}
+
+
+/* BOOKING BANNER */
+
+.details-booking {
+    padding: 80px 20px;
+    text-align: center;
+    background: #333333;
+    color: #FFFFFF;
+}
+
+.details-booking h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.details-booking p {
+    color: #CCCCCC;
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #111111;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.footer-content h2 {
+    color: #C0C0C0;
+    margin-bottom: 15px;
+}
+
+.footer-content p {
+    color: #AAAAAA;
+    margin-bottom: 10px;
+}
+
+
+/* ANIMATIONS */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* TABLET RESPONSIVENESS */
+
+@media screen and (max-width: 900px) {
+
+    .room-detail-section {
+        gap: 30px;
+        padding: 60px 5%;
+    }
+
+    .room-detail-image img {
+        height: 350px;
+    }
+
+    .services-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .room-detail-content h2 {
+        font-size: 28px;
+    }
+
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 600px) {
+
+    .details-hero {
+        min-height: 300px;
+    }
+
+    .details-hero h1 {
+        font-size: 30px;
+        letter-spacing: 2px;
+    }
+
+    .details-hero p {
+        font-size: 15px;
+    }
+
+    .details-intro,
+    .room-services {
+        padding: 50px 6%;
+    }
+
+    .details-intro h2,
+    .room-services h2 {
+        font-size: 25px;
+    }
+
+    .room-detail-section,
+    .room-detail-section.reverse {
+        flex-direction: column;
+        padding: 45px 6%;
+        gap: 30px;
+    }
+
+    .room-detail-image,
+    .room-detail-content {
+        width: 100%;
+    }
+
+    .room-detail-image img {
+        height: 270px;
+    }
+
+    .room-detail-content h2 {
+        font-size: 27px;
+    }
+
+    .room-detail-content h3 {
+        font-size: 22px;
+    }
+
+    .services-container {
+        grid-template-columns: 1fr;
+    }
+
+    .details-booking {
+        padding: 55px 20px;
+    }
+
+    .details-booking h2 {
+        font-size: 25px;
+    }
+
+}
