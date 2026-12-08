@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<head>     
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        Reservation | Grand Palace Hotel
+    </title>
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/reservation.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+
+        <div class="logo">
+            <h2>GRAND PALACE</h2>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="rooms.html">Rooms</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="reservation.html" class="nav-btn">Book Now</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+
+<!-- RESERVATION HERO -->
+<section class="reservation-hero">
+
+    <div class="reservation-hero-content">
+        <h1>MAKE A RESERVATION</h1>
+
+        <p>
+            Book your stay with us and experience comfort,
+            elegance and luxury.
+        </p>
+    </div>
+
+</section>
+
+
+<!-- RESERVATION SECTION -->
+<section class="reservation-section">
+
+    <div class="reservation-heading">
+        <span>BOOK YOUR STAY</span>
+
+        <h2>Reserve Your Room</h2>
+
+        <p>
+            Complete the form below with your details
+            and preferred booking information.
+        </p>
+    </div>
+
+
+    <div class="reservation-container">
+
+        <!-- BOOKING FORM -->
+        <div class="reservation-form">
+
+            <h3>Guest Information</h3>
+
+            <form action="#" method="post">
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="fullname">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="fullname"
+                            name="fullname"
+                            placeholder="Enter your full name"
+                            required
+                        >
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="Enter your phone number"
+                            required
+                        >
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="country">Country</label>
+
+                        <select id="country" name="country" required>
+                            <option value="">Select Country</option>
+                            <option value="Nigeria">Nigeria</option>
+                            <option value="Ghana">Ghana</option>
+                            <option value="South Africa">South Africa</option>
+                            <option value="Kenya">Kenya</option>
+                            <option value="United Kingdom">United Kingdom</option>
+                            <option value="United States">United States</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                </div>
+
+
+                <h3 class="booking-heading">Booking Information</h3>
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="checkin">Check-in Date</label>
+
+                        <input
+                            type="date"
+                            id="checkin"
+                            name="checkin"
+                            required
+                        >
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="checkout">Check-out Date</label>
+
+                        <input
+                            type="date"
+                            id="checkout"
+                            name="checkout"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="room">Select Room</label>
+
+                        <select id="room" name="room" required>
+
+                            <option value="">Choose a Room</option>
+
+                            <option value="Standard Room">
+                                Standard Room - ₦35,000/night
+                            </option>
+
+                            <option value="Deluxe Room">
+                                Deluxe Room - ₦55,000/night
+                            </option>
+
+                            <option value="Executive Suite">
+                                Executive Suite - ₦85,000/night
+                            </option>
+
+                        </select>
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="guests">Number of Guests</label>
+
+                        <select id="guests" name="guests" required>
+
+                            <option value="">Select Guests</option>
+                            <option value="1">1 Guest</option>
+                            <option value="2">2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+
+                        </select>
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+                    <label for="requests">Special Requests</label>
+
+                    <textarea
+                        id="requests"
+                        name="requests"
+                        rows="5"
+                        placeholder="Enter any special requests..."
+                    ></textarea>
+                </div>
+
+
+                <button type="submit" class="reservation-btn">
+                    Submit Reservation
+                </button>
+
+            </form>
+
+        </div>
+
+
+        <!-- BOOKING INFORMATION -->
+        <div class="reservation-info">
+
+            <h3>Why Book With Us?</h3>
+
+            <div class="info-box">
+                <h4>Luxury Accommodation</h4>
+
+                <p>
+                    Enjoy beautifully designed rooms
+                    with modern facilities.
+                </p>
+            </div>
+
+
+            <div class="info-box">
+                <h4>Comfort and Relaxation</h4>
+
+                <p>
+                    Experience a peaceful environment
+                    designed for your comfort.
+                </p>
+            </div>
+
+
+            <div class="info-box">
+                <h4>24/7 Security</h4>
+
+                <p>
+                    Your safety and comfort remain
+                    important to us.
+                </p>
+            </div>
+
+
+            <div class="info-box">
+                <h4>Excellent Services</h4>
+
+                <p>
+                    Enjoy quality hospitality and
+                    friendly customer service.
+                </p>
+            </div>
+
+
+            <div class="reservation-contact">
+                <h4>Need Assistance?</h4>
+
+                <p>Contact our reservation team for assistance.</p>
+
+                <p>Email: info@efosaprosper1@gmail.com</p>
+
+                <p>Phone: +234 903 132 5282</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- BOOKING NOTICE -->
+<section class="booking-notice">
+
+    <h2>Thank You for Choosing Grand Palace Hotel</h2>
+
+    <p>
+        We look forward to making your stay comfortable
+        and memorable.
+    </p>
+
+    <a href="rooms.html">Explore Our Rooms</a>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="footer-content">
+
+        <h2>GRAND PALACE HOTEL</h2>
+
+        <p>Experience Luxury Like Never Before.</p>
+
+            <p>Email: efosaprosper1@gmail.com</p>
+            <p>Phone: +234 903 132 5282</p>
+            <p>Location: Asaba Delta State Nigeria</p>
+
+        <p>
+            &copy; 2026 Grand Palace Hotel.
+            All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
