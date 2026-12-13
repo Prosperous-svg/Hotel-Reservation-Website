@@ -170,7 +170,7 @@
 
 .reservation-section {
     padding: 70px 8%;
-    background: #171717;
+    background: whitesmoke;
 }
 
 .reservation-heading {
@@ -185,7 +185,7 @@
 }
 
 .reservation-heading h2 {
-    color: #FFFFFF;
+    color: black;
     font-size: 34px;
     margin: 15px 0;
 }
