@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.82)),
+        url("../images/hotel-banner.jpg");
+
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    border-bottom: 1px solid #444;
+}
+
+.logo {
+    color: #fff;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.back-link {
+    color: #fff;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    color: silver;
+}
+
+.login-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.login-box {
+    background: #1c1c1c;
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    border: 1px solid #555;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.login-box h1 {
+    text-align: center;
+    color: #c0c0c0;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #aaa;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #ddd;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 13px;
+    background: #111;
+    border: 1px solid #555;
+    border-radius: 5px;
+    color: white;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #c0c0c0;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #c0c0c0;
+    color: #111;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: white;
+    transform: translateY(-2px);
+}
+
+.customer-link {
+    text-align: center;
+    margin-top: 25px;
+    color: #aaa;
+}
+
+.customer-link a {
+    color: #c0c0c0;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.customer-link a:hover{
+    color: rgb(131, 129, 129);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #444;
+    color: #888;
+}
+
+@media (max-width: 500px) {
+    header {
+        padding: 20px 5%;
+    }
+
+    .logo {
+        font-size: 16px;
+    }
+
+    .login-box {
+        padding: 25px;
+    }
+}
