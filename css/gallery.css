@@ -3,7 +3,7 @@
 .gallery-hero {
     min-height: 400px;
     background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
-    url('/images/hotel-about.jpg');
+    url('/images/hotel-banner.jpg');
 
     background-position: center;
     background-size: cover;
@@ -48,6 +48,7 @@
     text-align: center;
     padding: 70px 20px 40px;
     max-width: 850px;
+    color: black;
     margin: auto;
 }
 
