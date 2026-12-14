@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Receptionist Dashboard | Grand Palace Hotel</title>
+
+    <link rel="stylesheet" href="css/receptionist-dashboard.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h2>GRAND PALACE</h2>
+            <span>HOTEL</span>
+        </div>
+
+        <div class="staff-info">
+            <div class="profile-icon">R</div>
+            <h3>Receptionist</h3>
+            <p>Staff Account</p>
+        </div>
+
+        <!-- NAVIGATION -->
+        <nav class="sidebar-nav">
+
+            <a href="#overview" class="active">Dashboard</a>
+
+            <a href="#book-room">Book a Room</a>
+
+            <a href="#reservations">Manage Reservations</a>
+
+            <a href="#payments">Confirm Payments</a>
+
+            <a href="#guest-orders">Guest Orders</a>
+
+            <a href="#order-history">Order History</a>
+
+        </nav>
+
+        <a href="login.html" class="logout">Logout</a>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOP HEADER -->
+        <header class="top-header">
+
+            <div>
+                <h1>Receptionist Dashboard</h1>
+                <p>Manage guest reservations and front-desk activities.</p>
+            </div>
+
+            <div class="header-profile">
+                <div class="profile-icon">R</div>
+                <span>Receptionist</span>
+            </div>
+
+        </header>
+
+
+        <!-- DASHBOARD OVERVIEW -->
+        <section id="overview" class="dashboard-section">
+
+            <div class="welcome-banner">
+
+                <h2>Welcome to the Front Desk</h2>
+
+                <p>
+                    Manage customer bookings, confirm payments,
+                    receive guest orders and provide excellent
+                    hotel services.
+                </p>
+
+                <a href="#book-room" class="banner-btn">
+                    Create Reservation
+                </a>
+
+            </div>
+
+
+            <!-- SUMMARY CARDS -->
+            <div class="summary-cards">
+
+                <div class="summary-card">
+                    <h3>Today's Check-ins</h3>
+                    <p class="number">08</p>
+                    <span>Expected arrivals</span>
+                </div>
+
+                <div class="summary-card">
+                    <h3>Today's Check-outs</h3>
+                    <p class="number">05</p>
+                    <span>Expected departures</span>
+                </div>
+
+                <div class="summary-card">
+                    <h3>Pending Reservations</h3>
+                    <p class="number">06</p>
+                    <span>Awaiting confirmation</span>
+                </div>
+
+                <div class="summary-card">
+                    <h3>Pending Payments</h3>
+                    <p class="number">04</p>
+                    <span>Awaiting verification</span>
+                </div>
+
+                <div class="summary-card">
+                    <h3>New Guest Orders</h3>
+                    <p class="number">09</p>
+                    <span>New service requests</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BOOK A ROOM -->
+        <section id="book-room" class="dashboard-section">
+
+            <div class="section-heading">
+                <h2>Book a Room for a Customer</h2>
+            </div>
+
+            <div class="form-box">
+
+                <p class="section-description">
+                    Enter the customer's information below to create
+                    a new hotel reservation.
+                </p>
+
+                <form action="#" method="post">
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+                            <label for="customer-name">Customer Full Name</label>
+                            <input type="text" id="customer-name"
+                            name="customer-name"
+                            placeholder="Enter customer's full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="customer-email">Email Address</label>
+                            <input type="email" id="customer-email"
+                            name="customer-email"
+                            placeholder="Enter customer's email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="customer-phone">Phone Number</label>
+                            <input type="tel" id="customer-phone"
+                            name="customer-phone"
+                            placeholder="Enter phone number" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="room-type">Room Type</label>
+
+                            <select id="room-type" name="room-type" required>
+                                <option value="">Select Room Type</option>
+                                <option value="standard">Standard Room</option>
+                                <option value="deluxe">Deluxe Room</option>
+                                <option value="executive">Executive Room</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="check-in">Check-in Date</label>
+                            <input type="date" id="check-in"
+                            name="check-in" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="check-out">Check-out Date</label>
+                            <input type="date" id="check-out"
+                            name="check-out" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="guests">Number of Guests</label>
+                            <input type="number" id="guests"
+                            name="guests" min="1"
+                            placeholder="Number of guests" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="payment-method">Payment Method</label>
+
+                            <select id="payment-method" name="payment-method">
+                                <option value="">Select Payment Method</option>
+                                <option value="bank-transfer">Bank Transfer</option>
+                                <option value="card">Card Payment</option>
+                                <option value="cash">Cash at Hotel</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+                        <label for="special-request">Special Requests</label>
+
+                        <textarea id="special-request"
+                        name="special-request" rows="4"
+                        placeholder="Enter any special requests..."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        Create Reservation
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+        <!-- MANAGE RESERVATIONS -->
+        <section id="reservations" class="dashboard-section">
+
+            <div class="section-heading">
+                <h2>Manage Reservations</h2>
+            </div>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Booking ID</th>
+                            <th>Customer</th>
+                            <th>Room Type</th>
+                            <th>Check-in</th>
+                            <th>Check-out</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>#GPH001</td>
+                            <td>John Smith</td>
+                            <td>Deluxe</td>
+                            <td>20 Dec 2026</td>
+                            <td>23 Dec 2026</td>
+                            <td>₦165,000</td>
+                            <td><span class="status pending">Pending</span></td>
+                            <td>
+                                <a href="#reservations" class="table-btn">
+                                    Review
+                                </a>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>#GPH002</td>
+                            <td>Mary James</td>
+                            <td>Standard</td>
+                            <td>22 Dec 2026</td>
+                            <td>24 Dec 2026</td>
+                            <td>₦70,000</td>
+                            <td><span class="status confirmed">Confirmed</span></td>
+                            <td>
+                                <a href="#reservations" class="table-btn">
+                                    View
+                                </a>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>#GPH003</td>
+                            <td>David Brown</td>
+                            <td>Executive</td>
+                            <td>25 Dec 2026</td>
+                            <td>28 Dec 2026</td>
+                            <td>₦255,000</td>
+                            <td><span class="status pending">Pending</span></td>
+                            <td>
+                                <a href="#reservations" class="table-btn">
+                                    Review
+                                </a>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONFIRM PAYMENTS -->
+        <section id="payments" class="dashboard-section">
+
+            <div class="section-heading">
+                <h2>Confirm Payments</h2>
+            </div>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Payment ID</th>
+                            <th>Customer</th>
+                            <th>Booking ID</th>
+                            <th>Payment Method</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>#PAY001</td>
+                            <td>John Smith</td>
+                            <td>#GPH001</td>
+                            <td>Bank Transfer</td>
+                            <td>₦165,000</td>
+                            <td><span class="status pending">Pending</span></td>
+                            <td>
+                                <a href="#payments" class="table-btn">
+                                    Verify
+                                </a>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>#PAY002</td>
+                            <td>Mary James</td>
+                            <td>#GPH002</td>
+                            <td>Card Payment</td>
+                            <td>₦70,000</td>
+                            <td><span class="status confirmed">Confirmed</span></td>
+                            <td>
+                                <a href="#payments" class="table-btn">
+                                    View
+                                </a>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p class="notice">
+                Always verify that a payment has been received before
+                marking it as confirmed.
+            </p>
+
+        </section>
+
+
+        <!-- GUEST ORDERS -->
+        <section id="guest-orders" class="dashboard-section">
+
+            <div class="section-heading">
+                <h2>Guest Orders</h2>
+            </div>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Guest Name</th>
+                            <th>Room Number</th>
+                            <th>Order Type</th>
+                            <th>Order Details</th>
+                            <th>Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>#ORD001</td>
+                            <td>John Smith</td>
+                            <td>204</td>
+                            <td>Food & Drinks</td>
+                            <td>Breakfast</td>
+                            <td>20 Dec 2026</td>
+                            <td><span class="status pending">Pending</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>#ORD002</td>
+                            <td>Mary James</td>
+                            <td>105</td>
+                            <td>Housekeeping</td>
+                            <td>Room Cleaning</td>
+                            <td>20 Dec 2026</td>
+                            <td><span class="status processing">Processing</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>#ORD003</td>
+                            <td>David Brown</td>
+                            <td>301</td>
+                            <td>Room Service</td>
+                            <td>Extra Towels</td>
+                            <td>20 Dec 2026</td>
+                            <td><span class="status completed">Completed</span></td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- ORDER HISTORY -->
+        <section id="order-history" class="dashboard-section">
+
+            <div class="section-heading">
+                <h2>Order History</h2>
+            </div>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Guest Name</th>
+                            <th>Order Type</th>
+                            <th>Description</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>#ORD004</td>
+                            <td>Sarah James</td>
+                            <td>Food & Drinks</td>
+                            <td>Lunch Order</td>
+                            <td><span class="status completed">Completed</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>#ORD005</td>
+                            <td>Michael John</td>
+                            <td>Housekeeping</td>
+                            <td>Room Cleaning</td>
+                            <td><span class="status completed">Completed</span></td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer>
+            <h2>GRAND PALACE HOTEL</h2>
+            <p>Luxury, Comfort and Exceptional Hospitality.</p>
+            <p>Email: efosaprosper1@gmail.com</p>
+            <p>Phone: +234 903 132 5282</p>
+            <p>Location: Asaba Delta State Nigeria</p>
+            <p>&copy; 2026 Grand Palace Hotel. All Rights Reserved.</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
