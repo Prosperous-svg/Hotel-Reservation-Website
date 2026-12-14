@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | Grand Palace Hotel</title>
+
+    <link rel="stylesheet" href="css/admin-dashboard.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h2>GRAND PALACE</h2>
+            <span>HOTEL</span>
+        </div>
+
+        <div class="admin-info">
+            <div class="profile-icon">
+                <img src="images/admin.png" alt="admin photo">
+            </div>
+            <h3>Efosa Prosper</h3>
+            <p>Admin Account</p>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="#overview" class="active">Dashboard</a>
+            <a href="#rooms">Manage Rooms</a>
+            <a href="#reservations">Reservations</a>
+            <a href="#payments">Payments</a>
+            <a href="#payment-history">Payment History</a>
+            <a href="#staff-registration">Register Staff</a>
+            <a href="#staff-records">Staff Records</a>
+        </nav>
+
+        <a href="login.html" class="logout">Logout</a>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- HEADER -->
+        <header class="top-header">
+
+            <div>
+                <h1>Admin Dashboard</h1>
+                <p>Manage and monitor hotel operations.</p>
+            </div>
+
+            <div class="header-profile">
+                <div class="profile-icon">
+                    <img src="images/admin.png" alt="admin photo">
+                </div>
+                <span>Prosperous</span>
+            </div>
+
+        </header>
+
+
+        <!-- OVERVIEW -->
+        <section id="overview" class="dashboard-section">
+
+            <div class="welcome-banner">
+                <h2>Welcome, Prosperous!</h2>
+
+                <p>
+                    Manage hotel rooms, monitor reservations,
+                    verify payments and control staff activities
+                    from one place.
+                </p>
+
+                <a href="#rooms" class="banner-btn">
+                    Manage Hotel
+                </a>
+            </div>
+
+
+            <!-- SUMMARY CARDS -->
+            <div class="summary-cards">
+
+                <div class="summary-card">
+                    <h3>Total Rooms</h3>
+                    <p class="number">50</p>
+                    <span>Registered hotel rooms</span>
+                </div>
+
+                <div class="summary-card">
+                    <h3>Available Rooms</h3>
+                    <p class="number">32</p>
+                    <span>Ready for booking</span>
+                </div>
+
+                <div class="summary-card">
+                    <h3>Total Reservations</h3>
+                    <p class="number">125</p>
+                    <span>All bookings</span>
+                </div>
+
+                <div class="summary-card">
+                    <h3>Pending Payments</h3>
+                    <p class="number">08</p>
+                    <span>Awaiting verification</span>
+                </div>
+
+                <div class="summary-card">
+                    <h3>Total Staff</h3>
+                    <p class="number">18</p>
+                    <span>Registered employees</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MANAGE ROOMS -->
+        <section id="rooms" class="dashboard-section">
+
+            <div class="section-heading">
+                <h2>Manage Hotel Rooms</h2>
+                <p>Add new rooms and manage existing room information.</p>
+            </div>
+
+            <div class="form-box">
+
+                <h3>Add New Room</h3>
+
+                <form action="#" method="post">
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+                            <label for="room-number">Room Number</label>
+                            <input type="text" id="room-number"
+                            name="room-number" placeholder="e.g. 101" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="room-type">Room Type</label>
+
+                            <select id="room-type" name="room-type" required>
+                                <option value="">Select Room Type</option>
+                                <option>Standard Room</option>
+                                <option>Deluxe Room</option>
+                                <option>Executive Room</option>
+                            
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="room-price">Price Per Night (₦)</label>
+                            <input type="number" id="room-price"
+                            name="room-price" placeholder="Enter room price" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="capacity">Room Capacity</label>
+                            <input type="number" id="capacity"
+                            name="capacity" min="1"
+                            placeholder="Number of guests" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="room-status">Room Status</label>
+
+                            <select id="room-status" name="room-status">
+                                <option>Available</option>
+                                <option>Unavailable</option>
+                                <option>Occupied</option>
+                                <option>Under Maintenance</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="amenities">Room Amenities</label>
+                            <input type="text" id="amenities"
+                            name="amenities"
+                            placeholder="Wi-Fi, TV, Air Conditioning">
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+                        <label for="room-description">Room Description</label>
+                        <textarea id="room-description" name="room-description"
+                        rows="4" placeholder="Describe the room..."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        Add Room
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- ROOM RECORDS -->
+            <h3 class="sub-heading">Room Records</h3>
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Room No.</th>
+                            <th>Room Type</th>
+                            <th>Price Per Night</th>
+                            <th>Capacity</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>101</td>
+                            <td>Standard</td>
+                            <td>₦35,000</td>
+                            <td>2 Guests</td>
+                            <td><span class="status available">Available</span></td>
+                            <td><a href="#rooms" class="table-btn">Edit</a></td>
+                        </tr>
+
+                        <tr>
+                            <td>204</td>
+                            <td>Deluxe</td>
+                            <td>₦55,000</td>
+                            <td>2 Guests</td>
+                            <td><span class="status occupied">Occupied</span></td>
+                            <td><a href="#rooms" class="table-btn">Edit</a></td>
+                        </tr>
+
+                        <tr>
+                            <td>301</td>
+                            <td>Executive</td>
+                            <td>₦85,000</td>
+                            <td>3 Guests</td>
+                            <td><span class="status maintenance">Under Maintenance</span></td>
+                            <td><a href="#rooms" class="table-btn">Edit</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- MANAGE RESERVATIONS -->
+        <section id="reservations" class="dashboard-section">
+
+            <div class="section-heading">
+                <h2>Manage Reservations</h2>
+                <p>Review customer bookings and reservation status.</p>
+            </div>
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Booking ID</th>
+                            <th>Customer</th>
+                            <th>Room</th>
+                            <th>Check-in</th>
+                            <th>Check-out</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>#GPH001</td>
+                            <td>Boss Hope</td>
+                            <td>Deluxe</td>
+                            <td>20 Dec 2026</td>
+                            <td>23 Dec 2026</td>
+                            <td>₦165,000</td>
+                            <td><span class="status pending">Pending</span></td>
+                            <td><a href="#reservations" class="table-btn">Review</a></td>
+                        </tr>
+
+                        <tr>
+                            <td>#GPH002</td>
+                            <td>Newman Osanega</td>
+                            <td>Standard</td>
+                            <td>22 Dec 2026</td>
+                            <td>24 Dec 2026</td>
+                            <td>₦70,000</td>
+                            <td><span class="status confirmed">Confirmed</span></td>
+                            <td><a href="#reservations" class="table-btn">View</a></td>
+                        </tr>
+
+                        <tr>
+                            <td>#GPH003</td>
+                            <td>David Chineye</td>
+                            <td>Executive</td>
+                            <td>25 Dec 2026</td>
+                            <td>28 Dec 2026</td>
+                            <td>₦255,000</td>
+                            <td><span class="status rejected">Rejected</span></td>
+                            <td><a href="#reservations" class="table-btn">View</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- MANAGE PAYMENTS -->
+        <section id="payments" class="dashboard-section">
+
+            <div class="section-heading">
+                <h2>Manage Payments</h2>
+                <p>Review and verify customer payments.</p>
+            </div>
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Payment ID</th>
+                            <th>Customer</th>
+                            <th>Booking ID</th>
+                            <th>Method</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>#PAY001</td>
+                            <td>Boss Hope</td>
+                            <td>#GPH001</td>
+                            <td>Bank Transfer</td>
+                            <td>₦165,000</td>
+                            <td><span class="status pending">Pending</span></td>
+                            <td><a href="#payments" class="table-btn">Verify</a></td>
+                        </tr>
+
+                        <tr>
+                            <td>#PAY002</td>
+                            <td>Newman Osanega</td>
+                            <td>#GPH002</td>
+                            <td>Card Payment</td>
+                            <td>₦70,000</td>
+                            <td><span class="status confirmed">Confirmed</span></td>
+                            <td><a href="#payments" class="table-btn">View</a></td>
+                        </tr>
+
+                        <tr>
+                            <td>#PAY003</td>
+                            <td>David Chineye</td>
+                            <td>#GPH003</td>
+                            <td>Cash at Hotel</td>
+                            <td>₦255,000</td>
+                            <td><span class="status failed">Failed</span></td>
+                            <td><a href="#payments" class="table-btn">Review</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+            <p class="notice">
+                Always verify that money has actually been received
+                before confirming a payment.
+            </p>
+
+        </section>
+
+
+        <!-- PAYMENT HISTORY -->
+        <section id="payment-history" class="dashboard-section">
+
+            <div class="section-heading">
+                <h2>Payment History</h2>
+                <p>View records of previous hotel transactions.</p>
+            </div>
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Payment ID</th>
+                            <th>Customer</th>
+                            <th>Booking ID</th>
+                            <th>Payment Method</th>
+                            <th>Amount</th>
+                            <th>Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>#PAY010</td>
+                            <td>Newman Osanaga</td>
+                            <td>#GPH010</td>
+                            <td>Card Payment</td>
+                            <td>₦120,000</td>
+                            <td>15 Dec 2026</td>
+                            <td><span class="status confirmed">Confirmed</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>#PAY011</td>
+                            <td>Wizzy FX</td>
+                            <td>#GPH011</td>
+                            <td>Bank Transfer</td>
+                            <td>₦85,000</td>
+                            <td>16 Dec 2026</td>
+                            <td><span class="status confirmed">Confirmed</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- STAFF REGISTRATION -->
+        <section id="staff-registration" class="dashboard-section">
+
+            <div class="section-heading">
+                <h2>Register New Staff</h2>
+                <p>Create staff accounts and assign their responsibilities.</p>
+            </div>
+
+            <div class="form-box">
+
+                <form action="#" method="post">
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+                            <label for="staff-name">Full Name</label>
+                            <input type="text" id="staff-name"
+                            name="staff-name"
+                            placeholder="Enter staff full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="staff-email">Email Address</label>
+                            <input type="email" id="staff-email"
+                            name="staff-email"
+                            placeholder="Enter staff email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="staff-phone">Phone Number</label>
+                            <input type="tel" id="staff-phone"
+                            name="staff-phone"
+                            placeholder="Enter phone number" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="staff-role">Assign Staff Role</label>
+
+                            <select id="staff-role" name="staff-role" required>
+                                <option value="">Select Staff Role</option>
+                                <option>Receptionist</option>
+                                <option>Housekeeping</option>
+                                <option>Kitchen Staff</option>
+                                <option>Security</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="staff-password">Temporary Password</label>
+                            <input type="password" id="staff-password"
+                            name="staff-password"
+                            placeholder="Create temporary password" required>
+                        </div>
+
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        Register Staff
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+        <!-- STAFF RECORDS -->
+        <section id="staff-records" class="dashboard-section">
+
+            <div class="section-heading">
+                <h2>Staff Records</h2>
+                <p>View registered hotel employees and their assigned roles.</p>
+            </div>
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Staff ID</th>
+                            <th>Full Name</th>
+                            <th>Email Address</th>
+                            <th>Phone Number</th>
+                            <th>Role</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>#STF001</td>
+                            <td>James Wilson</td>
+                            <td>james@example.com</td>
+                            <td>08012345678</td>
+                            <td>Receptionist</td>
+                            <td><span class="status available">Active</span></td>
+                            <td><a href="#staff-records" class="table-btn">View</a></td>
+                        </tr>
+
+                        <tr>
+                            <td>#STF002</td>
+                            <td>Grace Johnson</td>
+                            <td>grace@example.com</td>
+                            <td>08023456789</td>
+                            <td>Housekeeping</td>
+                            <td><span class="status available">Active</span></td>
+                            <td><a href="#staff-records" class="table-btn">View</a></td>
+                        </tr>
+
+                        <tr>
+                            <td>#STF003</td>
+                            <td>Peter Williams</td>
+                            <td>peter@example.com</td>
+                            <td>08034567890</td>
+                            <td>Kitchen Staff</td>
+                            <td><span class="status rejected">Inactive</span></td>
+                            <td><a href="#staff-records" class="table-btn">View</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer>
+            <p>Luxury, Comfort and Exceptional Hospitality.</p>
+            <p>Email: efosaprosper1@gmail.com</p>
+            <p>Phone: +234 903 132 5282</p>
+            <p>Location: Asaba Delta State Nigeria</p>
+            <p>&copy; 2026 Grand Palace Hotel. All Rights Reserved.</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>

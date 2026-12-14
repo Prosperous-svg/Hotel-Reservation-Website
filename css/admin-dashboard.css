@@ -1,0 +1,521 @@
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #111111;
+    display: flex;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* SIDEBAR */
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background: #111111;
+    color: #ffffff;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 25px 15px;
+    display: flex;
+    flex-direction: column;
+    z-index: 1000;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url('/images/hotel-banner.jpg');
+
+    background-position: center;
+    background-size: cover;
+}
+
+.logo {
+    text-align: center;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #555555;
+}
+
+.logo h2 {
+    font-size: 21px;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #c0c0c0;
+    font-size: 13px;
+    letter-spacing: 5px;
+}
+
+.admin-info {
+    text-align: center;
+    padding: 25px 10px;
+    border-bottom: 1px solid #555555;
+}
+
+.profile-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #c0c0c0;
+    color: #111111;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0 auto 10px;
+    overflow: hidden;
+
+    img{
+        width: 100px;
+        height: 100px;
+    }
+}
+
+.admin-info h3 {
+    font-size: 16px;
+}
+
+.admin-info p {
+    color: #c0c0c0;
+    font-size: 13px;
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 25px;
+}
+
+.sidebar-nav a {
+    color: #ffffff;
+    padding: 12px 15px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.sidebar-nav a:hover,
+.sidebar-nav a.active {
+    background: #c0c0c0;
+    color: #111111;
+}
+
+.logout {
+    margin-top: auto;
+    background: #ffffff;
+    color: #111111;
+    text-align: center;
+    padding: 12px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.logout:hover {
+    background: #c0c0c0;
+}
+
+
+/* MAIN CONTENT */
+.main-content {
+    width: calc(100% - 250px);
+    margin-left: 250px;
+    padding: 30px;
+}
+
+.top-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #dddddd;
+}
+
+.top-header h1 {
+    font-size: 28px;
+}
+
+.top-header p {
+    color: #666666;
+    font-size: 14px;
+}
+
+.header-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+}
+
+
+/* DASHBOARD SECTIONS */
+.dashboard-section {
+    margin-bottom: 45px;
+    scroll-margin-top: 20px;
+}
+
+.welcome-banner {
+    background: #111111;
+    color: #ffffff;
+    padding: 35px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url('/images/hotel-banner.jpg');
+
+    background-position: center;
+    background-size: cover;
+}
+
+.welcome-banner h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.welcome-banner p {
+    color: #dddddd;
+    max-width: 650px;
+    margin-bottom: 20px;
+}
+
+.banner-btn {
+    display: inline-block;
+    background: #c0c0c0;
+    color: #111111;
+    padding: 11px 22px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.banner-btn:hover {
+    background: #ffffff;
+    transform: translateY(-2px);
+}
+
+
+/* SUMMARY CARDS */
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 18px;
+}
+
+.summary-card {
+    background: #ffffff;
+    border: 1px solid #dddddd;
+    border-left: 4px solid #c0c0c0;
+    border-radius: 7px;
+    padding: 20px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.summary-card h3 {
+    font-size: 14px;
+    color: #555555;
+}
+
+.summary-card .number {
+    font-size: 30px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.summary-card span {
+    color: #777777;
+    font-size: 12px;
+}
+
+
+/* SECTION HEADINGS */
+.section-heading {
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    font-size: 23px;
+    margin-bottom: 5px;
+}
+
+.section-heading p {
+    color: #666666;
+    font-size: 14px;
+}
+
+.sub-heading {
+    margin: 30px 0 15px;
+    font-size: 19px;
+}
+
+
+/* FORMS */
+.form-box {
+    background: #ffffff;
+    border: 1px solid #dddddd;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.form-box h3 {
+    margin-bottom: 20px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: inherit;
+    background: #ffffff;
+    color: #111111;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #555555;
+    box-shadow: 0 0 0 2px rgba(192, 192, 192, 0.4);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.submit-btn {
+    background: #111111;
+    color: #ffffff;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: #555555;
+}
+
+
+/* TABLES */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    background: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 7px;
+}
+
+table {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+}
+
+thead {
+    background: #111111;
+    color: #ffffff;
+}
+
+th,
+td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #eeeeee;
+    font-size: 13px;
+}
+
+tbody tr:hover {
+    background: #f5f5f5;
+}
+
+.table-btn {
+    display: inline-block;
+    background: #c0c0c0;
+    color: #111111;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.table-btn:hover {
+    background: #111111;
+    color: #ffffff;
+}
+
+
+/* STATUS LABELS */
+.status {
+    display: inline-block;
+    padding: 5px 9px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.available,
+.confirmed {
+    background: #e4eee5;
+    color: #245b2a;
+}
+
+.occupied,
+.pending {
+    background: #fff0d5;
+    color: #805600;
+}
+
+.maintenance,
+.failed,
+.rejected {
+    background: #f8e1e1;
+    color: #8b2525;
+}
+
+
+/* NOTICE */
+.notice {
+    background: #f2f2f2;
+    border-left: 4px solid #c0c0c0;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 10px;
+    font-size: 13px;
+}
+
+
+/* FOOTER */
+footer {
+    border-top: 1px solid #dddddd;
+    padding: 20px 0;
+    text-align: center;
+    color: #666666;
+    font-size: 13px;
+}
+
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 1200px) {
+    .summary-cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 900px) {
+    body {
+        display: block;
+    }
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+
+    .sidebar-nav {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .logout {
+        margin-top: 20px;
+    }
+
+    .main-content {
+        width: 100%;
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .main-content {
+        padding: 18px;
+    }
+
+    .top-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .top-header h1 {
+        font-size: 23px;
+    }
+
+    .summary-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .welcome-banner {
+        padding: 25px 20px;
+    }
+
+    .welcome-banner h2 {
+        font-size: 21px;
+    }
+
+    .sidebar-nav {
+        grid-template-columns: 1fr;
+    }
+
+    .form-box {
+        padding: 18px;
+    }
+}
+
+
+/* REDUCED MOTION */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
