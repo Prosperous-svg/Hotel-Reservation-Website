@@ -27,6 +27,11 @@ body {
     top: 0;
     left: 0;
     display: flex;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url('/images/hotel-banner.jpg');
+
+    background-position: center;
+    background-size: cover;
     flex-direction: column;
     padding: 25px 15px;
     border-right: 1px solid #444;
@@ -210,6 +215,11 @@ body {
     background: linear-gradient(120deg, #333, #171717);
     border: 1px solid #777;
     border-radius: 10px;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url('/images/hotel-banner.jpg');
+
+    background-position: center;
+    background-size: cover;
     padding: 35px;
     margin-bottom: 30px;
 }

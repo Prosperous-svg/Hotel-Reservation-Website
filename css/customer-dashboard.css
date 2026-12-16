@@ -22,7 +22,11 @@ body {
 .sidebar {
     width: 260px;
     height: 100vh;
-    background: #1c1c1c;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url('/images/hotel-banner.jpg');
+
+    background-position: center;
+    background-size: cover;
     position: fixed;
     top: 0;
     left: 0;
@@ -207,11 +211,11 @@ body {
 /* WELCOME BANNER */
 
 .welcome-banner {
-    background: linear-gradient(
-        120deg,
-        #333,
-        #171717
-    );
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url('/images/hotel-banner.jpg');
+
+    background-position: center;
+    background-size: cover;
 
     border: 1px solid #555;
     border-radius: 10px;
